@@ -1,0 +1,36 @@
+{
+  "name": "voxnote",
+  "author": "syzygyhack",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "voxnote",
+    "uuid": "d7077177-5233-4750-8f88-f7c9065a09f8",
+    "projectType": "moddable",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": {},
+    "resources": {
+      "media": [
+        {
+          "menuIcon": true,
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "img/icon.png"
+        }
+      ]
+    }
+  }
+}
